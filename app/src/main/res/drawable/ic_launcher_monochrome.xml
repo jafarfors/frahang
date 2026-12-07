@@ -1,0 +1,11 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp" android:height="108dp"
+    android:viewportWidth="108" android:viewportHeight="108">
+    <!-- Логотип Frahang: буква ف с лицом, точка над ней — шафрановое солнце -->
+    <group android:translateX="11.58" android:translateY="8.64" android:scaleX="0.42" android:scaleY="0.42">
+        <path android:pathData="M44,98 C36,130 54,152 92,152 L136,152" android:strokeWidth="24" android:strokeLineCap="round" android:strokeColor="#FFFFFFFF" android:fillColor="#00000000" />
+        <path android:fillColor="#FFFFFFFF" android:fillType="evenOdd" android:pathData="M102,121 a34,34 0 1,0 68,0 a34,34 0 1,0 -68,0 Z M118.5,119 a5.5,8.5 0 1,0 11.0,0 a5.5,8.5 0 1,0 -11.0,0 Z M141.5,117 a5.5,8.5 0 1,0 11.0,0 a5.5,8.5 0 1,0 -11.0,0 Z" />
+        <path android:fillColor="#FFFFFFFF" android:pathData="M122,60 a12,12 0 1,0 24,0 a12,12 0 1,0 -24,0 Z" />
+    </group>
+</vector>

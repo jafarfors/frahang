@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-label="Frahang">
+  <defs>
+    <linearGradient id="fBg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#17BDB3"/><stop offset="1" stop-color="#0B4F5E"/></linearGradient>
+    <radialGradient id="fGlow" cx=".28" cy=".18" r=".75"><stop offset="0" stop-color="#FFFFFF" stop-opacity=".34"/><stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/></radialGradient>
+    <linearGradient id="fInk" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFFFFF"/><stop offset="1" stop-color="#C9EEEC"/></linearGradient>
+    <radialGradient id="fSun" cx=".35" cy=".3" r=".8"><stop offset="0" stop-color="#FFE3A3"/><stop offset="1" stop-color="#E3A23A"/></radialGradient>
+  </defs>
+  <rect width="200" height="200" rx="46" fill="url(#fBg)"/>
+  <rect width="200" height="200" rx="46" fill="url(#fGlow)"/>
+  <path d="M44 98 C36 130 54 152 92 152 L136 152" fill="none" stroke="url(#fInk)" stroke-width="24" stroke-linecap="round"/>
+  <circle cx="136" cy="121" r="34" fill="url(#fInk)"/>
+  <ellipse cx="124" cy="119" rx="5.5" ry="8.5" fill="#06242E"/>
+  <ellipse cx="147" cy="117" rx="5.5" ry="8.5" fill="#06242E"/>
+  <circle cx="134" cy="60" r="21" fill="#F2B544" opacity=".28"/>
+  <circle cx="134" cy="60" r="12" fill="url(#fSun)"/>
+</svg>

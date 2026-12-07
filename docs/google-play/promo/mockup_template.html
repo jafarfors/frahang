@@ -1,0 +1,71 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&family=Vazirmatn:wght@600&display=swap');
+:root{
+  --bg1:#04161c; --bg2:#0b3a44; --glow1:rgba(34,211,197,.35); --glow2:rgba(232,168,56,.28);
+  --ink:#eafaf8; --sub:#9cc9c4; --chip:rgba(255,255,255,.08); --chipb:rgba(255,255,255,.16);
+  --phone:#1c1d20; --phoneEdge:#3a3c40; --mac:#2b2d31; --macEdge:#46494f; --deck:#1f2124;
+  --shadow:rgba(0,0,0,.55);
+}
+body.light{
+  --bg1:#eef7f5; --bg2:#d5ece8; --glow1:rgba(20,170,160,.22); --glow2:rgba(232,168,56,.25);
+  --ink:#0c2b2f; --sub:#3f6c6c; --chip:rgba(255,255,255,.7); --chipb:rgba(12,43,47,.12);
+  --phone:#e9e6df; --phoneEdge:#cfcac0; --mac:#d7d9dc; --macEdge:#bfc2c6; --deck:#c9ccd0;
+  --shadow:rgba(20,60,60,.28);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:2400px;height:1350px;overflow:hidden}
+body{font-family:Inter,sans-serif;color:var(--ink);
+  background:radial-gradient(900px 700px at 78% 30%,var(--glow1),transparent 70%),
+             radial-gradient(800px 600px at 15% 95%,var(--glow2),transparent 70%),
+             linear-gradient(140deg,var(--bg1),var(--bg2));position:relative}
+.head{position:absolute;left:100px;top:110px;width:700px}
+.brand{display:flex;align-items:center;gap:22px}
+.brand img{width:96px;height:96px;border-radius:24px;box-shadow:0 10px 30px var(--shadow)}
+.brand .n{font-size:64px;font-weight:800;letter-spacing:-1.5px}
+.brand .fa{font-family:Vazirmatn;font-size:46px;color:var(--sub);margin-left:6px}
+h1{font-size:72px;line-height:1.05;font-weight:800;letter-spacing:-2px;margin-top:54px}
+h1 em{font-style:normal;background:linear-gradient(90deg,#22d3c5,#e8a838);-webkit-background-clip:text;color:transparent}
+p.s{font-size:28px;line-height:1.45;color:var(--sub);margin-top:26px}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:38px}
+.chips span{font-size:23px;font-weight:600;padding:11px 18px;border-radius:999px;background:var(--chip);border:1px solid var(--chipb)}
+.free{margin-top:34px;font-size:24px;color:var(--sub)}
+
+/* MacBook */
+.mac{position:absolute;left:1120px;top:150px;width:1180px}
+.lid{position:relative;width:1180px;height:770px;border-radius:38px 38px 10px 10px;background:#0a0a0b;
+  border:3px solid var(--macEdge);padding:26px 26px 30px;box-shadow:0 40px 90px var(--shadow)}
+.lid .scr{width:100%;height:100%;border-radius:12px;overflow:hidden;background:#000}
+.lid .scr img{width:100%;height:100%;object-fit:cover;object-position:top left;display:block}
+.notch{position:absolute;left:50%;top:0;transform:translateX(-50%);width:170px;height:30px;background:#0a0a0b;border-radius:0 0 14px 14px}
+.notch:after{content:"";position:absolute;left:50%;top:10px;width:9px;height:9px;border-radius:50%;background:#1d2a2e;transform:translateX(-50%)}
+.deck{position:relative;width:1340px;margin-left:-80px;height:34px;border-radius:4px 4px 30px 30px;
+  background:linear-gradient(var(--macEdge),var(--deck) 40%,var(--mac));box-shadow:0 30px 50px var(--shadow)}
+.deck:before{content:"";position:absolute;left:50%;top:0;transform:translateX(-50%);width:230px;height:12px;border-radius:0 0 12px 12px;background:var(--mac);filter:brightness(.85)}
+
+/* Pixel phones */
+.phone{position:absolute;width:400px;height:890px;border-radius:64px;background:var(--phone);padding:15px;
+  border:2px solid var(--phoneEdge);box-shadow:0 50px 90px var(--shadow),inset 0 0 0 2px rgba(255,255,255,.06)}
+.phone .scr{position:relative;width:100%;height:100%;border-radius:50px;overflow:hidden;background:#000}
+.phone .scr img{width:100%;height:100%;object-fit:cover;object-position:top;display:block}
+.phone .cam{position:absolute;left:50%;top:22px;transform:translateX(-50%);width:22px;height:22px;border-radius:50%;background:#0b0b0c;box-shadow:0 0 0 3px rgba(255,255,255,.05)}
+.phone .btn{position:absolute;right:-7px;width:5px;border-radius:0 4px 4px 0;background:var(--phoneEdge)}
+.p1{left:880px;top:360px;transform:rotate(-5deg);z-index:3}
+.p2{left:1290px;top:300px;transform:rotate(4deg);z-index:2;display:none}
+.p3{left:1890px;top:400px;transform:rotate(5deg);z-index:4}
+</style></head>
+<body class="__THEME__">
+<div class="head">
+  <div class="brand"><img src="__LOGO__"><span class="n">Frahang</span><span class="fa">فرهنگ</span></div>
+  <h1>Persian dictionary<br>in <em>three scripts</em></h1>
+  <p class="s">Every word in Latin, Arabic and Tajik Cyrillic — with English, Russian and German translations, synonyms and verses from the Shahnameh.</p>
+  <div class="chips"><span>Lat · فا · Тҷ</span><span>Works offline</span><span>EN · RU · DE</span><span>No ads</span></div>
+  <p class="free">Android app + desktop dictionary manager</p>
+</div>
+
+<div class="mac"><div class="lid"><div class="notch"></div><div class="scr"><img src="__DM__"></div></div><div class="deck"></div></div>
+
+<div class="phone p1"><div class="scr"><img src="__P1__"><div class="cam"></div></div><i class="btn" style="top:200px;height:90px"></i><i class="btn" style="top:320px;height:150px"></i></div>
+<div class="phone p3"><div class="scr"><img src="__P2__"><div class="cam"></div></div><i class="btn" style="top:200px;height:90px"></i><i class="btn" style="top:320px;height:150px"></i></div>
+</body></html>

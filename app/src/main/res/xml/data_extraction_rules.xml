@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Резервная копия Android 12+ (облако Google и перенос на новый телефон).
+     Не копируем вход: Supabase хранит токен сессии в стандартных настройках приложения
+     (<пакет>_preferences.xml). После восстановления пользователь просто войдёт заново.
+     Словарь тоже не копируем: приложение само берёт его из своей копии. Настройки вида (тема, язык и т. п.) копируются. -->
+<data-extraction-rules>
+    <cloud-backup>
+        <exclude domain="sharedpref" path="com.frahang.dictionary_preferences.xml" />
+        <exclude domain="database" path="dictionary.db" />
+        <exclude domain="database" path="dictionary.db-journal" />
+    </cloud-backup>
+    <device-transfer>
+        <exclude domain="sharedpref" path="com.frahang.dictionary_preferences.xml" />
+        <exclude domain="database" path="dictionary.db" />
+        <exclude domain="database" path="dictionary.db-journal" />
+    </device-transfer>
+</data-extraction-rules>

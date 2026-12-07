@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- AppCompat-тема нужна для смены языка через AppCompatDelegate -->
+    <style name="Theme.MyPersianDictYak" parent="Theme.AppCompat.Light.NoActionBar">
+        <item name="android:windowBackground">@color/window_bg</item>
+    </style>
+</resources>

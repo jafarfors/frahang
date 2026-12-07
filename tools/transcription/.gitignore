@@ -1,0 +1,5 @@
+work.db
+*.xlsx
+__pycache__/
+upload/
+source.db

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Резервная копия Android 11 и старше. Те же исключения, что в data_extraction_rules.xml:
+     без токена входа Supabase и без копии словаря. -->
+<full-backup-content>
+    <exclude domain="sharedpref" path="com.frahang.dictionary_preferences.xml" />
+    <exclude domain="database" path="dictionary.db" />
+    <exclude domain="database" path="dictionary.db-journal" />
+</full-backup-content>
